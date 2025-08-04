@@ -5,4 +5,5 @@ python-whois
 requests
 beautifulsoup4
 aiohttp
-playwright 
+playwright
+python-multipart 
